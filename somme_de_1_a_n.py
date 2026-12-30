@@ -4,6 +4,7 @@ n = 1
 while n<=N:
     somme = somme + n
     n +=1
+print(f"N : {N}")
 print(f"la somme de d'argent est {somme} dhs.")
 N = int(input("saisir le nombre de jours :"))
 n = 0
