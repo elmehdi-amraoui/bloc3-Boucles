@@ -12,19 +12,19 @@ n = 1
 while n <= 3:
      n = n + 1
      print("n à la sortie :", n)
-mot = input("tapper un mot :")
+"""mot = input("tapper un mot :")
 while mot != "stop":
     if mot == "stop":
         break
     else:
         mot = input("tapper un mot :")
-        print("Bravo vous avez tappez stop")
+        print("Bravo vous avez tappez stop")"""
 mot = input("tapper un mot :")
 while True:
     if mot == "stop":
         break
     else:
         mot = input("tapper un mot :")
-        print("Bravo vous avez tappez stop")
+        print(f"Bravo vous avez tappez {mot}")
 
         
