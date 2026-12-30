@@ -1,13 +1,13 @@
 N = int(input("saisir le nombre de jours :"))
-s = 0
+somme = 0
 n = 1
 while n<=N:
-    s = s + n
+    somme = somme + n
     n +=1
-print(f"la somme de d'argent est {s} dhs.")
+print(f"la somme de d'argent est {somme} dhs.")
 """N = int(input("saisir le nombre de jours :"))
-s = 0
-while s<=N:
-    s = s + n
-    s+=1
-print(f"la somme de d'argent est {s} dhs.")"""
+somme = 0
+while somme<=N:
+    somme = somme + n
+    somme+=1
+print(f"la somme de d'argent est {somme} dhs.")"""
